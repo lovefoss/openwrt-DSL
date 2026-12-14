@@ -10,9 +10,8 @@ TP-Link VC-220-G3u model modem-router you can flash it with the help of the repo
 This modem has DSL mode but also it can be used  as an gigabit fiber router. Because of that, 
 it is widely distributed by Türkiye's ISP's. They maybe even made a deal with manufacturers and produced 
 this modem for only themselves, we don't know. This project aims to fill this void, an other repo created 
-with help of the techolay (https://techolay.net/sosyal/konu/vc-220-g3u-modemde-openwrt-kurulumu-nasil-yapilir.68737/page-26#posts) forum
-("https://github.com/sarss58/vc220-g3u-v2-openwrt-kolay-kurulum") has flashing constructions which 
-will be translated to English in the future. 
+with help of the techolay (https://techolay.net/sosyal/konu/vc-220-g3u-modemde-openwrt-kurulumu-nasil-yapilir.68737/page-26#posts) 
+forum has flashing constructions which will be translated to English in the future: ("https://github.com/sarss58/vc220-g3u-v2-openwrt-kolay-kurulum").
 
 ---
 
