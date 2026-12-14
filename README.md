@@ -5,12 +5,13 @@
 ## OPENWRT-DSL, AN OPENWRT FORK
 
 OpenWrt-DSL project aims to support DSL modem-routers that are used widely 
-in developing countries (unfortunate but reality). The first modem-router is 
-TP-Link VC-220-G3u model modem-router. This modem has DSL mode but also it can be used 
-as an gigabit fiber router. Because of that, it is widely distributed by Türkiye's ISP's.
-They maybe even made a deal with manufacturers and produced this modem for onyl themselves, we don't know.
-This project aims to fill this void, an other repo ("https://github.com/sarss58/vc220-g3u-v2-openwrt-kolay-kurulum")
-has flashing constructions which will be translated to English in the future. 
+in developing countries (unfortunate but reality). The first supported modem-router is 
+TP-Link VC-220-G3u model modem-router you can flash it with the help of the repo mentioned below. 
+This modem has DSL mode but also it can be used  as an gigabit fiber router. Because of that, 
+it is widely distributed by Türkiye's ISP's. They maybe even made a deal with manufacturers and produced 
+this modem for only themselves, we don't know. This project aims to fill this void, an other repo 
+("https://github.com/sarss58/vc220-g3u-v2-openwrt-kolay-kurulum") has flashing constructions which 
+will be translated to English in the future. 
 
 ---
 
